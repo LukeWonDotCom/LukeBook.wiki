@@ -1,4 +1,4 @@
-## **Installation**   
+  
 * Unzip/move the files into a folder in your web server  
 * Go to **phpmyadmin** and import ``lukebook.sql`` to your desired database  
 * Open the folder and edit db.php  
