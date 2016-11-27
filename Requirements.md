@@ -1,5 +1,4 @@
-## **Requirements**  
-
+  
 1. Mysql Server  
 2. Phpmyadmin (_Must be this_)  
 3. Php server  
